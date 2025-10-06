@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr. Nahuel Seijas Gioia – Abogado</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: 'Lato', sans-serif; background-color:#f5f7fa; color:#333; }
+
+    /* Header */
+    header { background-color:#1E3A8A; color:#fff; padding:20px; text-align:center; }
+    header h1 { font-family: 'Lora', serif; font-size:2rem; margin-bottom:10px; }
+    nav { margin-top:10px; }
+    nav a { color:#fff; margin:0 15px; text-decoration:none; font-weight:bold; }
+    nav a:hover { text-decoration:underline; }
+
+    /* Hero */
+    .hero {
+      background: url('images/fondo-hero.jpg') center center / cover no-repeat;
+      color: #fff; 
+      text-align:center; 
+      padding:120px 20px; 
+      position:relative;
+      min-height: 450px;
+    }
+    .hero::after {
+      content:""; 
+      position:absolute; 
+      top:0; left:0; width:100%; height:100%; 
+      background-color: rgba(0,0,0,0.5);
+    }
+    .hero-content { position:relative; z-index:1; }
+    .hero h2 { font-size:2.5rem; margin-bottom:20px; }
+    .hero p { font-size:1.2rem; margin-bottom:30px; }
+    .hero a { background-color:#2980b9; color:#fff; padding:15px 30px; text-decoration:none; border-radius:6px; font-weight:bold; transition:0.3s; }
+    .hero a:hover { background-color:#1c5d99; }
+
+    /* Secciones */
+    .section { padding:60px 20px; max-width:1000px; margin:0 auto; }
+    .section h3 { text-align:center; font-family:'Lora', serif; color:#1E3A8A; margin-bottom:40px; }
+
+    /* Tarjetas con Grid */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      justify-items: center;
+    }
+
+    .card {
+      background-color:#fff;
+      padding:25px;
+      border-radius:10px;
+      box-shadow:0 4px 15px rgba(0,0,0,0.1);
+      text-align:center;
+      transition:0.3s;
+      display:flex;
+      flex-direction:column;
+      justify-content:space-between;
+      width:100%;
+    }
+
+    .card:hover { transform: translateY(-5px); box-shadow:0 8px 20px rgba(0,0,0,0.15); }
+    .card h4 { margin-bottom:15px; color:#2980b9; font-size:1.2rem; }
+    .card p { font-size:0.95rem; line-height:1.5; }
+
+    /* Sobre mí */
+    .about { display:flex; flex-wrap:wrap; align-items:center; gap:40px; justify-content:center; }
+    .about img { border-radius:15px; max-width:300px; width:100%; object-fit:cover; height:400px; }
+    .about p { flex:1; font-size:1rem; line-height:1.6; max-width:600px; }
+        
+    /* Filosofía */
+    .filosofia { background:#fff; padding:80px 20px; text-align:center; }
+    .filosofia h3 { font-family:'Lora', serif; font-size:2rem; color:#1E3A8A; margin-bottom:30px; }
+    .filosofia p { font-size:1.1rem; color:#444; max-width:800px; margin:15px auto; line-height:1.8; }
+    .filosofia .btn {
+      display:inline-block; margin-top:30px; padding:14px 30px;
+      background:#1E3A8A; color:#fff; text-decoration:none; font-weight:bold;
+      border-radius:6px; transition:0.3s;
+    }
+    .filosofia .btn:hover { background:#324c7c; }
+
+    /* Contacto */
+    .contact a { display:inline-block; margin:10px; background-color:#2980b9; color:#fff; padding:12px 25px; border-radius:6px; text-decoration:none; font-weight:bold; transition:0.3s; }
+    .contact a:hover { background-color:#1c5d99; }
+    .social a { color:#1E3A8A; margin:0 10px; font-size:1.3rem; text-decoration:none; transition:0.3s; }
+    .social a:hover { color:#2980b9; }
+
+    /* Footer */
+    footer { background-color:#1E3A8A; color:#fff; text-align:center; padding:25px; margin-top:40px; }
+
+    /* Responsivo */
+    @media(max-width:768px){
+      .about { flex-direction:column; text-align:center; }
+      .about img { margin:0 auto; height:auto; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Dr. Nahuel Seijas Gioia</h1>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#areas">Áreas</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#filosofia">Filosofía</a>
+      <a href="#porque-elegirme">Por qué elegirme</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="inicio">
+    <div class="hero-content">
+      <h2>Abogado</h2>
+      <p>Atención personalizada y soluciones legales claras en derecho laboral, familia, civil, penal y sucesiones.</p>
+      <a href="https://wa.me/5491144483648" target="_blank">📱 Consultá por WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- Áreas de práctica -->
+  <section class="section" id="areas">
+  <h3>Áreas de Práctica</h3>
+  <div class="cards">
+    <div class="card">
+      <h4>💼 Derecho Laboral</h4>
+      <p>Despidos, reclamos salariales, acoso laboral y accidentes de trabajo (ART).</p>
+    </div>
+    <div class="card">
+      <h4>👨‍👩‍👧 Derecho de Familia</h4>
+      <p>Divorcios, alimentos, régimen de visitas y violencia familiar.</p>
+    </div>
+    <div class="card">
+      <h4>🏠 Derecho en Materia de Seguros</h4>
+      <p>Accidentes de tránsito e incumplimiento contractual.</p>
+    </div>
+    <div class="card">
+      <h4>⚖️ Derecho Penal</h4>
+      <p>Defensa y asesoramiento en causas penales.</p>
+    </div>
+    <div class="card">
+      <h4>📜 Sucesiones</h4>
+      <p>Inicio y seguimiento completo del trámite sucesorio.</p>
+    </div>
+    <div class="card">
+      <h4>👴 Derecho Previsional</h4>
+      <p>Art. 9, Ganancias, jubilaciones especiales y régimen docente.</p>
+    </div>
+  </div>
+  </section>
+
+
+  <!-- Sobre mí -->
+  <section class="section" id="sobre-mi">
+    <h3>Sobre mí</h3>
+    <div class="about">
+      <img src="images/nahuel.png" alt="Dr. Nahuel Seijas Gioia">
+      <p>Soy el <strong>Dr. Nahuel Seijas Gioia</strong>, abogado matriculado. Mi objetivo es brindar un <strong>asesoramiento legal claro, directo y humano</strong>, orientado a resolver los conflictos de las personas con transparencia y eficacia. Trabajo de forma independiente, con atención personalizada y total confidencialidad.</p>
+    </div>
+  </section>
+
+  <!-- Filosofía -->
+  <section class="filosofia" id="filosofia">
+    <h3>Nuestra Filosofía</h3>
+    <p>En nuestro estudio creemos en pensar distinto. No nos conformamos con lo establecido, buscamos nuevas perspectivas para defender los intereses de nuestros clientes.</p>
+    <p>No seguimos caminos fáciles ni soluciones estándar. Creemos en la creatividad aplicada al derecho, en la estrategia y en la innovación jurídica.</p>
+    <p>Podés estar de acuerdo con nosotros o cuestionarnos, pero lo que nunca vas a poder hacer es ignorarnos, porque trabajamos para marcar la diferencia.</p>
+    <p>Nuestra misión es encontrar soluciones donde otros ven obstáculos. Imaginar alternativas, construir argumentos sólidos, generar cambios y avanzar siempre un paso más.</p>
+    <p>Defendemos, acompañamos e inspiramos. Porque nuestra tarea no es solo resolver conflictos, sino también ayudar a transformar realidades y abrir nuevas posibilidades.</p>
+    <a href="https://wa.me/5491144483648" target="_blank" class="btn">Agendá una consulta</a>
+  </section>
+
+  <!-- Por qué elegirme -->
+  <section class="section" id="porque-elegirme">
+    <h3>Por qué elegirme</h3>
+    <div class="cards">
+      <div class="card">
+        <h4>Atención directa</h4>
+        <p>Contacto directo con el profesional, sin intermediarios.</p>
+      </div>
+      <div class="card">
+        <h4>Comunicación clara</h4>
+        <p>Explicaciones sencillas y seguimiento constante.</p>
+      </div>
+      <div class="card">
+        <h4>Honorarios transparentes</h4>
+        <p>Precios claros y primera consulta gratuita.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section class="section contact" id="contacto">
+    <h3>Contacto</h3>
+    <p>Atiendo en Ciudad Autónoma de Buenos Aires y de forma virtual en todo el país.</p>
+    <a href="https://wa.me/5491144483648" target="_blank">WhatsApp</a>
+    <a href="mailto:nahuelseijasgioia@gmail.com">Email</a>
+    <div class="social">
+      <a href="https://linkedin.com/in/nahuel-seijas-gioia-390775127" target="_blank">LinkedIn</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Dr. Nahuel Seijas Gioia – Abogado
+  </footer>
+
+</body>
+</html>
